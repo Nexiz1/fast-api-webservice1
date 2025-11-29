@@ -47,8 +47,8 @@ app/
 ### 1. 저장소 클론
 
 ```bash
-git clone https://github.com/Nexiz1/fastapi-webservice.git
-cd fastapi-webservice
+git clone https://github.com/Nexiz1/fast-api-webservice1
+cd fast-api-webservice1
 ```
 
 ### 2. 가상환경 생성 및 활성화
@@ -87,13 +87,6 @@ uvicorn app.main:app --reload
 ```
 
 API 문서: http://localhost:8000/docs
-
-## Docker로 실행
-
-```bash
-docker build -t fastapi-webservice .
-docker run -p 8000:8000 fastapi-webservice
-```
 
 ## API 엔드포인트
 
@@ -221,7 +214,7 @@ LOG_LEVEL=WARNING # 경고 이상만
 프론트엔드 연동을 위한 CORS 설정:
 
 ```env
-CORS_ORIGINS=["http://localhost:3000", "https://your-domain.com"]
+CORS_ORIGINS=["http://localhost:3000"]
 CORS_ALLOW_CREDENTIALS=True
 CORS_ALLOW_METHODS=["*"]
 CORS_ALLOW_HEADERS=["*"]
